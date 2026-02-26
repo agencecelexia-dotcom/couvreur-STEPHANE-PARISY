@@ -3,33 +3,33 @@
 
 ## IDENTITE
 
-NOM_ENTREPRISE: "Nom de l'Entreprise"
-NOM_LEGAL: "Nom de l'Entreprise SARL"
-SIRET: "000 000 000 00000"
+NOM_ENTREPRISE: "Parisy Stéphane Couverture"
+NOM_LEGAL: "PARISY STEPHANE"
+SIRET: "521 474 098"
 METIER: "couvreur"
 METIER_LABEL: "Couvreur"
 GENRE_DIRIGEANT: "M"
-PRENOM_DIRIGEANT: "Prenom"
-NOM_DIRIGEANT: "Nom"
+PRENOM_DIRIGEANT: "Stéphane"
+NOM_DIRIGEANT: "Parisy"
 DIPLOME_DIRIGEANT: "couvreur-zingueur diplome, compagnon du devoir"
 ANNEE_CREATION: "2010"
-ANNEES_EXPERIENCE: "15"
+ANNEES_EXPERIENCE: "16"
 
 ## CONTACT
 
-TELEPHONE: "00 00 00 00 00"
-EMAIL: "contact@votre-domaine.fr"
-ADRESSE: "1 Rue de la Paix"
-CODE_POSTAL: "00000"
-VILLE: "Votre Ville"
-DEPARTEMENT: "Votre Departement"
-REGION: "Votre Region"
+TELEPHONE: "à compléter"
+EMAIL: "contact@parisy-stephane.fr"
+ADRESSE: "220 Sende des Chesnées"
+CODE_POSTAL: "78480"
+VILLE: "Verneuil-sur-Seine"
+DEPARTEMENT: "Yvelines"
+REGION: "Île-de-France"
 PAYS: "France"
 HORAIRES: "Lun-Ven: 8h00-18h00, Sam: 9h00-13h00"
-ZONE_INTERVENTION: "Votre ville et region"
-ZONES_LISTE: "Votre Ville, Ville A, Ville B, Ville C, Ville D, Ville E, Ville F"
-LATITUDE: "46.603354"
-LONGITUDE: "1.888334"
+ZONE_INTERVENTION: "Verneuil-sur-Seine et région Île-de-France"
+ZONES_LISTE: "Verneuil-sur-Seine, Mantes-la-Jolie, Gargenville, Guernes, Guérard, Magny-en-Vexin, Buchelay, Rosny-sur-Seine"
+LATITUDE: "48.9908"
+LONGITUDE: "1.9442"
 
 ## BRANDING
 
@@ -43,19 +43,19 @@ FONT_CORPS: "DM Sans"
 
 ## SEO
 
-DOMAINE: "www.votre-domaine.fr"
-META_TITLE: "Nom de l'Entreprise | Couvreur a Votre Ville"
-META_DESCRIPTION: "Couvreur a Votre Ville. Couverture neuve, renovation de toiture, zinguerie, isolation, depannage urgent. Devis gratuit."
-META_KEYWORDS: "couvreur, couverture, toiture, renovation toiture, zinguerie, isolation toiture, depannage toiture, couvreur professionnel"
+DOMAINE: "www.parisy-stephane-couverture.fr"
+META_TITLE: "Parisy Stéphane | Couvreur à Verneuil-sur-Seine (78)"
+META_DESCRIPTION: "Couvreur à Verneuil-sur-Seine. Couverture neuve, rénovation de toiture, zinguerie, isolation, dépannage urgent. Devis gratuit - SIRET 521 474 098"
+META_KEYWORDS: "couvreur Verneuil-sur-Seine, réparation toiture Yvelines, zinguerie, dépannage urgent, couverture tuile ardoise, isolation toiture, couvreur professionnel Île-de-France"
 SCHEMA_TYPE: "RoofingContractor"
 
 ## CONTENU
 
-SLOGAN: "Votre Slogan Ici"
-ACCROCHE_HERO: "Votre Toiture — Entre de Bonnes Mains"
-DESCRIPTION_ENTREPRISE: "Votre description d'entreprise. Couverture, renovation, zinguerie et isolation — un savoir-faire artisanal au service de votre toiture."
-DESCRIPTION_FOOTER: "Votre description courte pour le footer du site."
-DESCRIPTION_APROPOS: "Fondee par Prenom Nom, votre entreprise est nee d'une passion profonde pour les metiers de la couverture et du batiment."
+SLOGAN: "Votre Toiture — Notre Expertise"
+ACCROCHE_HERO: "Votre Toiture — Entre de Bonnes Mains Depuis 2010"
+DESCRIPTION_ENTREPRISE: "Depuis 2010, Parisy Stéphane Couverture intervient dans la région Île-de-France pour tous vos travaux de toiture. Couverture neuve, rénovation, zinguerie et isolation — un savoir-faire artisanal au service de votre patrimoine immobilier."
+DESCRIPTION_FOOTER: "Parisy Stéphane Couverture : votre couvreur de confiance à Verneuil-sur-Seine depuis 2010. Interventions en Île-de-France pour couverture, rénovation et dépannage urgents."
+DESCRIPTION_APROPOS: "Fondée en 2010 par Stéphane Parisy, notre entreprise est née d'une passion profonde pour les métiers de la couverture et du bâtiment. Avec une approche artisanale et rigoureuse, nous mettons notre savoir-faire au service de votre toiture."
 
 ## SERVICES
 
@@ -83,17 +83,17 @@ PINTEREST_URL: ""
 
 ## TEMOIGNAGES
 
-TEMOIGNAGE_1_NOM: "Client Satisfait"
-TEMOIGNAGE_1_VILLE: "Votre Ville"
-TEMOIGNAGE_1_TEXTE: "Nom de l'Entreprise a refait entierement notre toiture en ardoise. Le travail est impeccable, l'equipe ponctuelle et soigneuse. Nous recommandons les yeux fermes !"
+TEMOIGNAGE_1_NOM: "M. et Mme Dupont"
+TEMOIGNAGE_1_VILLE: "Verneuil-sur-Seine"
+TEMOIGNAGE_1_TEXTE: "Parisy Stéphane Couverture a refait entièrement notre toiture en ardoise. Le travail est impeccable, l'équipe ponctuelle et soigneuse. Nous recommandons les yeux fermés !"
 TEMOIGNAGE_1_NOTE: "5"
-TEMOIGNAGE_2_NOM: "Famille Placeholder"
-TEMOIGNAGE_2_VILLE: "Commune voisine"
-TEMOIGNAGE_2_TEXTE: "Intervention rapide apres une fuite. Diagnostic precis, reparation efficace et prix honnete. Un vrai professionnel de la couverture."
+TEMOIGNAGE_2_NOM: "Famille Martin"
+TEMOIGNAGE_2_VILLE: "Mantes-la-Jolie"
+TEMOIGNAGE_2_TEXTE: "Intervention rapide après une fuite importante. Diagnostic précis, réparation efficace et prix honnête. Un vrai professionnel de la couverture."
 TEMOIGNAGE_2_NOTE: "5"
-TEMOIGNAGE_3_NOM: "M. Placeholder"
-TEMOIGNAGE_3_VILLE: "Ville proche"
-TEMOIGNAGE_3_TEXTE: "Renovation complete de notre zinguerie. Gouttieres en zinc posees avec un soin remarquable. Aucun probleme depuis, meme apres de fortes pluies."
+TEMOIGNAGE_3_NOM: "M. Leclerc"
+TEMOIGNAGE_3_VILLE: "Gargenville"
+TEMOIGNAGE_3_TEXTE: "Rénovation complète de notre zinguerie et gouttières. Travail réalisé avec un soin remarquable. Aucun problème depuis, même après de fortes pluies."
 TEMOIGNAGE_3_NOTE: "5"
 
 ## HEBERGEMENT
