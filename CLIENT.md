@@ -17,8 +17,8 @@ ANNEES_EXPERIENCE: "16"
 
 ## CONTACT
 
-TELEPHONE: "à compléter"
-EMAIL: "contact@parisy-stephane.fr"
+TELEPHONE: "06 99 77 00 61"
+EMAIL: "renovtoiture78@gmail.com"
 ADRESSE: "220 Sende des Chesnées"
 CODE_POSTAL: "78480"
 VILLE: "Verneuil-sur-Seine"
